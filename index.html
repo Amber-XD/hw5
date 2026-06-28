@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <script>
+        const cookies = document.cookie.split("; ");
+
+        for (let cookie of cookies) {
+            const [key, value] = cookie.split("=");
+
+            if (key === "theme") {
+                document.documentElement.classList.add(value);
+            }
+        }
+    </script>
+
+    <script src="JS/index.js" defer></script>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+<div class="container"><h2>Login Form</h2>
+    <form id="form">
+        <div class="field">
+            <div class="label-row"><label for="username">Username:</label>
+                <p class="error" id="usernameError"></p></div>
+            <input type="text" id="username"></div>
+        <div class="field">
+            <div class="label-row"><label for="email">Email:</label>
+                <p class="error" id="emailError"></p></div>
+            <input type="text" id="email"></div>
+        <div class="field">
+            <div class="label-row"><label for="password">Password:</label>
+                <p class="error" id="passwordError"></p></div>
+            <input type="password" id="password"></div>
+        <div class="field"><label for="theme">Theme:</label> <select id="theme">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+        </select></div>
+        <button type="submit">Login</button>
+        <button type="button" id="logout">Logout</button>
+    </form>
+    <div id="message"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    transition: 0.3s;
+}
+
+.container {
+    width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    transition: 0.3s;
+}
+
+h2 {
+    text-align: center;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin: 0;
+}
+
+#message {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Dark Theme Styles */
+html.dark body{
+    background: #1f1f1f;
+    color: white;
+}
+
+html.dark body .container {
+    background: #333;
+}
+
+html.dark body input, html.dark body select {
+    background: #555;
+    color: white;
+    border: 1px solid #777;
+}
+
+html.dark body button {
+    background: #555;
+    color: white;
+    border: 1px solid #777;
+}
